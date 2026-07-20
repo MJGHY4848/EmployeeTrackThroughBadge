@@ -1,0 +1,10 @@
+# detection-only dataset configuration with train/val/test
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 3
+names:
+  0: apron
+  1: no_apron
+  2: badge
